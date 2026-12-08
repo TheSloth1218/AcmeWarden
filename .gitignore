@@ -1,0 +1,14 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/
+.env
+.env.*
+security_log.csv
+security_log.txt
+triage_results.csv
+triage_results.json
+results.csv
+results.json
+rule.txt
+detection_rule*.txt
