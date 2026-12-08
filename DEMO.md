@@ -17,5 +17,5 @@ semgrep scan --config auto logtriage.py
 On Windows PowerShell, use `Get-Content rule.txt` in place of `cat rule.txt` if preferred.
 
 ## Recording or screenshots
+https://youtu.be/pu8RkHPHAe0
 
-TODO: Add the actual 2–3 minute recording link or labeled demo screenshots after running the tool against the Qwen server.
